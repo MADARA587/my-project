@@ -5,3 +5,4 @@
 "Feature work" 
 >>>>>>> feature
 "Feature work" 
+"Master changes" 
