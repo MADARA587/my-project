@@ -6,3 +6,4 @@
 >>>>>>> feature
 "Feature work" 
 "Master changes" 
+"More changes" 
