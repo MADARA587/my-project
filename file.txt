@@ -1,1 +1,7 @@
 "Hello Git" 
+<<<<<<< HEAD
+=======
+"Feature work" 
+"Feature work" 
+>>>>>>> feature
+"Feature work" 
